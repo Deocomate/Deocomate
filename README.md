@@ -65,7 +65,7 @@ class MinhLong:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗺️ <a href="https://github.com/Deocomate/itinerary-plan-generator">Itinerary & Quotation Generator</a></h3>
+      <h3>🗺️ <a href="https://github.com/Deocomate/tour-itinerary-quote-generator">Itinerary & Quotation Generator</a></h3>
       <p>Travel-agency tool: a 3-step wizard builds tour itineraries, prices hotel rooms (FIT / GIT, seasonal rates, FOC) and exports a <b>Word quote</b>. Shipped as a Windows installer.</p>
       <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite&theme=dark" height="28" alt="Python, FastAPI, SQLite" />
       <code>python-docx</code>
