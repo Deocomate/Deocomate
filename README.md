@@ -112,7 +112,7 @@ class MinhLong:
 ## 📈 Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Deocomate&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true&count_private=true&hide_rank=true&hide=issues&card_width=420" height="150" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Deocomate&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true&hide_rank=true&hide=issues&card_width=420" height="150" alt="GitHub stats" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="" />
